@@ -10,7 +10,6 @@ The objective is to understand customer spending patterns, product preferences, 
 - Pandas
 - NumPy
 - PostgreSQL
-- SQL
 - Power BI
 - Jupyter Notebook
 
